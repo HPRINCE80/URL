@@ -1,5 +1,4 @@
 # URL Shortener App created by Prince
-
 A simple full-stack URL shortening application built with React on the frontend and Express + MongoDB on the backend.
 
 The app lets users:
